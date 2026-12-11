@@ -25,3 +25,7 @@ venv\Scripts\activate
 pip install django
 python manage.py migrate
 python manage.py runserver
+
+https://github.com/user-attachments/assets/1be15b35-2fc4-48ff-813d-12675be57e97
+
+
