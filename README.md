@@ -3,9 +3,13 @@ A Django web application for road safety: it collects readings from thermal sens
 
 ##Team
 _Elsaeed Zakaria Ahmed Barakat
+
 _Mohamed Elmahdy Mohamed Elmahdy
+
 _Alaa Mohamed Abdel Hamid
+
 _Maram Ayman Ahmed
+
 
 ##Demo video
 The demo video is in this repository: RoadSafety.mp4
